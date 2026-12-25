@@ -97,7 +97,7 @@ jobs:
   integration_gradle:
     name: Integration / Gradle
     needs: validate
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     permissions:
       checks: write
       contents: read
